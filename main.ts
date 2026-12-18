@@ -48,7 +48,7 @@ function assembleHandIn(): string {
   }
 
   const dossier = buildDossier(outDir, CAPS);
-  writeFileSync(join(outDir, 'dossier.json'), JSON.stringify(dossier, null, 2));
+  writeFileSync(join(outDir, 'dossier.json'), dossier);
   return outDir;
 }
 
